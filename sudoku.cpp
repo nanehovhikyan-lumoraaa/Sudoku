@@ -238,7 +238,7 @@ void MainWindow::handleCheckButtonClicked()
     }
     else
     {
-        showGameMessage("Keep Trying", "There are some mistaked in your solution. Check your numbers!", "resources/dissapointed.png");
+        showGameMessage("Keep Trying", "There are some mistakes in your solution. Check your numbers!", "resources/dissapointed.png");
     }
 }
 

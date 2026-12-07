@@ -180,7 +180,6 @@ Make sure the solution is a valid Sudoku and that every given in the puzzle appe
 - **Relative image paths.** Dialog images are found only if the working directory contains the `resources` folder.
 - **Timer label after Retry/New Game.** `secondsPassed` is reset to 0, but the label updates on the next timer tick.
 - **Unused members.** `puzzleBank`, `solutionBank` and the `QSoundEffect` forward declaration in `sudoku.h` are not used yet.
-- **Typo in a message.** "mistaked" in the *Keep Trying* dialog should read "mistakes".
 
 ---
 

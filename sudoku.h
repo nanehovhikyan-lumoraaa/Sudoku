@@ -9,7 +9,6 @@ class QVBoxLayout;
 class QHBoxLayout;
 class QTimer;
 class QLabel;
-class QSoundEffect;
 
 class MainWindow: public QWidget
 {
